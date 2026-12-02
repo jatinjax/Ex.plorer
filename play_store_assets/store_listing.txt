@@ -1,0 +1,70 @@
+================================================================
+GOOGLE PLAY STORE LISTING — Ex.plorer (com.ex.plorer)
+================================================================
+
+1. APP TITLE (max 30 chars)
+----------------------------------------------------------------
+Ex.plorer: Dual-Pane Files
+(26 characters — Alternative short title: Ex.plorer)
+
+
+2. SHORT DESCRIPTION (max 80 chars)
+----------------------------------------------------------------
+Dual-pane tree file manager for storage, cloud, archives, Office docs & Wi-Fi.
+(78 characters)
+
+
+3. FULL DESCRIPTION (max 4,000 chars)
+----------------------------------------------------------------
+Ex.plorer is a dual-pane tree-view file manager for Android built for structured browsing, batch file operations, cloud & network storage access, archive management, document editing, and local Wi-Fi file transfers.
+
+DUAL-PANE TREE NAVIGATION
+• Work across two independent file panels in Classic Peeking mode on phones or Side-by-Side Split mode on tablets and wide screens.
+• Expand folders inline with tree guide lines, step back cleanly along your previous folder path, swap or sync panes, and copy or move items directly between panes.
+• Auto-detect internal shared storage, SD cards, USB OTG drives, and Storage Access Framework (SAF) linked folders.
+• Long-press any file or folder for quick actions: properties & checksums (MD5/SHA-1/SHA-256), disk map, open in opposite pane, rename, copy, clipboard queue, move, compress to ZIP, extract, duplicate, search, and home screen shortcuts.
+
+INSTANT SEARCH & BATCH MANAGEMENT
+• Room-cached Instant Search finds files and folders recursively across storage by name, extension, or text content.
+• Filter inside any folder recursively in-pane, multi-select search results for single-tap batch deletion, or batch-rename files using prefixes, suffixes, find/replace, and numbering.
+
+CLOUD & NETWORK STORAGE (WEB STORAGE, LAN, FTP & SSH)
+• Browse cloud accounts directly in the expandable tree: Google Drive, OneDrive, Dropbox, Box, pCloud, Yandex Disk, ownCloud/Nextcloud, WebDAV, and companion cloud providers via OAuth 2.0 or SAF.
+• Connect to SMB/LAN shares, FTP servers, SFTP/SSH hosts, and DLNA devices, or discover local devices with the built-in LAN scanner.
+
+ARCHIVES & BUILT-IN DOCUMENT SUITE
+• Archives: Browse ZIP, 7z, JAR, APK, and RAR (1.5–5.0) archives inline as folders; preview media, text, and PDFs inside archives, extract selectively or in place, and create ZIP archives.
+• Office Documents & PDFs: View, edit, and export Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) files to PDF, plus view and annotate multi-page PDF documents with zoom and page navigation.
+• Text, Code & Hex Viewers: Edit plain text, JSON, XML, Markdown, and source files with configurable encoding, or inspect raw binary files byte by byte in the Hex viewer.
+• Media Playback: Built-in zoomable image gallery with slideshow, mini audio player bar, and video player.
+
+WI-FI LAN & BROWSER FILE SHARING
+• LocalSend-compatible Wi-Fi LAN Share: Send and receive files, folders, text messages, and APKs over local Wi-Fi without cables or mobile data, with TLS encryption, optional PIN approval, and transfer history.
+• Built-in Wi-Fi HTTP File Server & FTP Server: Transfer files directly between your Android device and any desktop browser or FTP client on the same Wi-Fi network.
+
+STORAGE UTILITIES, SECURITY & CUSTOMIZATION
+• Disk Map: Visualize folder sizes proportionally to locate large files quickly.
+• App Manager: Filter user and system apps, inspect package details, open app settings, export APK backups, or share APKs over Wi-Fi.
+• PIN & Biometric Vault: Protect private files inside an isolated folder excluded from cloud backups, plus a Recycle Bin to restore accidentally deleted local files.
+• Personalization: 9 themes (Classic Sage, Classic Dark, AMOLED Black, Midnight Navy, Forest Emerald, Crimson Graphite, Classic Light, Warm Sepia, and System Dynamic), configurable side rail buttons, grid mode, and display scaling (70%–140%).
+
+PERMISSIONS NOTICE
+• All Files Access (optional on Android 11+): Used to browse, search, copy, move, compress, and organize files across shared storage and removable media. Individual folders can also be linked via Android's Storage Access Framework.
+• Nearby Wi-Fi Devices & Notifications (optional on Android 13+): Used for local network discovery and transfer progress notifications during Wi-Fi sharing.
+
+
+4. RECOMMENDED PLAY CONSOLE METADATA
+----------------------------------------------------------------
+• Application ID: com.ex.plorer
+• App Name: Ex.plorer
+• Version: 1.0.0 (versionCode 1)
+• Category: Tools
+• Tags: File Manager, Productivity, Cloud Storage, Archive Manager, Document Editor
+• Content Rating: Everyone
+• Developer Contact: naturalveggies@gmail.com
+• Ready Store Assets (play_store_assets/play_console_ready/):
+  - app_icon_512x512.png
+  - feature_graphic_1024x500.png
+  - screenshot_1_dual_pane_1080x1920.png
+  - screenshot_2_archives_pdf_1080x1920.png
+  - screenshot_3_tools_themes_1080x1920.png

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Network security configuration for Ex.plorer.
+  Allows user-initiated local Wi-Fi (LAN) HTTP peer-to-peer transfers
+  (LocalSend protocol v2 over HTTP) on Android 9+ (API 28+).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

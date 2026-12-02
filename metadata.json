@@ -1,0 +1,6 @@
+{
+  "name": "Ex.plorer",
+  "description": "Dual-pane tree-view Android file manager with ZIP/RAR archive browser, built-in PDF reader, hex & text editors, disk map, app manager, PIN vault, and Wi-Fi LAN file sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

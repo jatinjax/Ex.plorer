@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Ex.plorer</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #1c2422;
+      --muted: #4f5f5b;
+      --accent: #2e6b5e;
+      --border: #dce5e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111615;
+        --card: #18201e;
+        --text: #e9f0ee;
+        --muted: #a6b7b2;
+        --accent: #6ec6b2;
+        --border: #2a3734;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Ex.plorer</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp;
+      <strong>App Package:</strong> <code>com.ex.plorer</code> &nbsp;|&nbsp;
+      <strong>Contact:</strong> <a href="mailto:naturalveggies@gmail.com">naturalveggies@gmail.com</a>
+    </p>
+
+    <p>
+      <strong>Ex.plorer</strong> is a dual-pane Android file manager built with privacy first.
+      We do <strong>not</strong> operate remote tracking servers, and we do <strong>not</strong> collect,
+      sell, rent, or share your personal data, files, cloud credentials, or usage analytics with third parties.
+    </p>
+
+    <h2>1. Data We Do Not Collect</h2>
+    <ul>
+      <li><strong>No Developer Account or Tracking:</strong> Ex.plorer does not require creating a developer account and does not collect your contacts, call logs, precise GPS location, or advertising identifiers.</li>
+      <li><strong>No Ads or Analytics SDKs:</strong> Ex.plorer contains no third-party advertising networks, tracking pixels, or behavioral analytics SDKs.</li>
+      <li><strong>On-Device Processing:</strong> File browsing, archive extraction/compression (ZIP, 7z, RAR), Office document viewing/editing/printing (<code>.doc</code>, <code>.docx</code>, <code>.xls</code>, <code>.xlsx</code>, <code>.ppt</code>, <code>.pptx</code>, <code>.rtf</code>), PDF viewing/annotation/printing, text/hex editing, media playback, and Instant Search indexing all run locally on your device.</li>
+    </ul>
+
+    <h2>2. Cloud Storage, Google Drive &amp; Network Connections (Optional)</h2>
+    <p>You may optionally connect Ex.plorer to external cloud storage or network servers that you choose:</p>
+    <ul>
+      <li><strong>Cloud Providers (Web Storage):</strong> Google Drive, OneDrive, Dropbox, Box, pCloud, Yandex Disk, ownCloud/Nextcloud, WebDAV, and companion cloud providers via OAuth 2.0, WebDAV, or Android's Storage Access Framework (SAF).</li>
+      <li><strong>Network Servers:</strong> User-configured SMB/LAN shares, FTP/FTPS servers, SFTP/SSH hosts, and DLNA media devices.</li>
+      <li><strong>Direct Client-to-Provider Communication:</strong> When you connect a cloud or network account, Ex.plorer communicates <strong>directly</strong> between your device and the provider or server you configured. Your files, directory listings, email address, and OAuth tokens are never routed through or stored on developer-owned servers.</li>
+      <li><strong>Local Credential Storage:</strong> OAuth tokens and account metadata are stored strictly locally on your device in private app storage (<code>xplorer_cloud_accounts_secure.xml</code>), which is explicitly excluded from Android cloud auto-backup and device-to-device transfer. Disconnecting an account immediately removes its local tokens and cached folder listings.</li>
+      <li>
+        <strong>Google API Services User Data Policy (Google Drive):</strong>
+        Ex.plorer's use and transfer to any other app of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the <strong>Limited Use</strong> requirements. Google Drive permissions (<code>https://www.googleapis.com/auth/drive</code> and <code>https://www.googleapis.com/auth/userinfo.email</code>) are used solely to show your account label in the file tree and to let you browse, download, upload, copy, move, rename, create folders in, and delete files in your Google Drive at your explicit request. Ex.plorer never uses Google user data for advertising, profiling, sale to third parties, or training generalized AI/ML models.
+      </li>
+    </ul>
+
+    <h2>3. Permissions Used and Why</h2>
+    <p>Ex.plorer requests only permissions required for the features you use:</p>
+    <ul>
+      <li><strong>All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>) &amp; Legacy Storage (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> on Android 12 and earlier):</strong> Used solely to browse, search, organize, copy, move, rename, compress/extract, view, edit, print, and manage files across internal shared storage and removable media (SD cards / USB OTG). You may also grant folder-only access via Android's Storage Access Framework (SAF).</li>
+      <li><strong>Install Packages (<code>REQUEST_INSTALL_PACKAGES</code>):</strong> Used strictly when you explicitly choose to install a local <code>.apk</code> file from within Ex.plorer via Android's system package installer.</li>
+      <li><strong>Network &amp; Nearby Wi-Fi (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>, <code>NEARBY_WIFI_DEVICES</code> with <code>neverForLocation</code>):</strong> Used strictly for user-initiated cloud/WebDAV/SMB/FTP/SSH connections, LAN scanning, LocalSend-compatible TLS-encrypted Wi-Fi transfers, and optional PIN-protected local HTTP/FTP Wi-Fi servers. Ex.plorer never accesses GPS or device location.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional on Android 13+ to display incoming local Wi-Fi transfer alerts and transfer progress.</li>
+      <li><strong>Biometrics (<code>USE_BIOMETRIC</code>):</strong> Optional, used strictly on-device via Android's system BiometricPrompt to unlock app lock or the private Vault when enabled. Biometric data is managed solely by Android OS and is never accessed or stored by Ex.plorer.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Optional haptic feedback for completed file operations (configurable in Settings).</li>
+      <li><strong>Launchable Apps Visibility (<code>ACTION_MAIN</code> / <code>CATEGORY_LAUNCHER</code> query):</strong> Used solely by the built-in App Manager so you can view launchable apps, inspect version and APK size, open system app settings, or export/share APK backups locally. Your installed app list never leaves your device.</li>
+    </ul>
+
+    <h2>4. Local Storage, Caching, Security &amp; Data Deletion</h2>
+    <ul>
+      <li><strong>Preferences, History &amp; Persistent Search Cache:</strong> App settings (themes, display scaling, pane layout, last visited folder paths, bookmarks, linked folders, browsing/transfer history) are stored locally via Android DataStore/SharedPreferences. To avoid rescanning large storage on every launch, Ex.plorer maintains a local on-device persistent metadata cache and Room/SQLite search index with incremental delta sync.</li>
+      <li><strong>Vault, Recycle Bin, Wi-Fi PIN &amp; TLS Keys:</strong> Private Vault files, soft-deleted Recycle Bin entries, local TLS certificates (<code>.localsend_tls.p12</code>), Wi-Fi File Server access PINs, and saved cloud credentials remain exclusively in app-private storage and are excluded from Android cloud auto-backup. Optional Vault and app-lock PINs are stored locally only as SHA-256 hashes.</li>
+      <li><strong>Deleting Your Data:</strong> You can disconnect cloud accounts, clear browsing/search/transfer history, empty the Recycle Bin, remove Vault items, unlink folders, or erase all app data anytime inside Ex.plorer, via Android System Settings (<em>Apps &rarr; Ex.plorer &rarr; Storage &rarr; Clear data</em>), or by uninstalling the app.</li>
+    </ul>
+
+    <h2>5. Third-Party Apps, Printing &amp; Sharing</h2>
+    <p>
+      When you use <em>Open with</em>, <em>Print</em>, <em>Share</em>, cloud storage, or local Wi-Fi transfer to send or print files with another app, printer service, cloud provider, or device you select, the receiving app, service, or device handles those files under its own privacy policy.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Ex.plorer does not knowingly collect personal information from anyone, including children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy if future releases introduce new features or permissions. Any updates will be reflected by the Effective Date at the top of this page.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions, concerns, or privacy requests regarding Ex.plorer, please contact:
+      <a href="mailto:naturalveggies@gmail.com">naturalveggies@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>

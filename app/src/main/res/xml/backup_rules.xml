@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto Backup rules for Android 11 and earlier (API 24-30).
+  Excludes private Vault files, Recycle Bin entries, and local TLS private key from cloud backup.
+-->
+<full-backup-content>
+    <exclude domain="file" path=".xplorer_vault" />
+    <exclude domain="file" path=".xplorer_trash" />
+    <exclude domain="file" path=".localsend_tls.p12" />
+    <exclude domain="sharedpref" path="xplorer_cloud_accounts_secure.xml" />
+</full-backup-content>
